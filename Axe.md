@@ -7,6 +7,8 @@ We control the axe using a Talon 500 motor which has a built in Talon FX motor c
 
 <h2 align="center">Code Breakdown</h2>
 
+The code is located [here](https://github.com/HVA-FRC-3824/2023-BatB/blob/master/2023-Promobot/src/main/java/frc/robot/subsystems/Axe.java).
+
 The code for the Axe is very simple.
 
 First we need to declare our Talon FX motor controller.
