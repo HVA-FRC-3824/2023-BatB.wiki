@@ -1,4 +1,4 @@
 * [Home](https://github.com/HVA-FRC-3824/2023-BatB/wiki)
 
   * [WestCoast.java](https://github.com/HVA-FRC-3824/2023-BatB/wiki/WestCoast) 
-  * [Pneuamtics.java](https://github.com/HVA-FRC-3824/2034-BatB/wiki/Pneumatics)
+  * [Pneuamtics.java](https://github.com/HVA-FRC-3824/2023-BatB/wiki/Pneumatics)
