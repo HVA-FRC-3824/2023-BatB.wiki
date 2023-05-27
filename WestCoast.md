@@ -1,8 +1,7 @@
 <h1 align="center">WestCoast.java</h1>
 
+<h2 align="center">Design</h2>
 WestCoast is driven traditionally with 2-4 motors. We used 2 on each side to power 2 sets of wheels. This drivetrain is also called a differential drive.
-
-> Note. Most of the code for this was taken from the example provide by CTR Electronics
 
 We used 4 Talon SRX motor controllers to drive our motors.
 

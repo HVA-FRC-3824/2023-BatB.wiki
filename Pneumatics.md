@@ -96,3 +96,4 @@ For this we get the trigger values on the controller:
 * Instead of having an `init()` function in the Pneumatics class we use the constructor as it is called everytime the class in created anyways.
 * All we had was double solenoids, in this case we only needed a single solenoid.
 * There was trouble getting the buttons to work on the controller for controlling the solenoid, so I put together a hacky solution to use triggers instead. I don't recommend using triggers for something like this, however I was running out of time and need a control for it. In the future, especially if you have several controls, use the buttons!
+* I made the variables all caps with underscores as I find that is easiest to read at glance and with no case sensitivity it's hard to mispell the variables.
