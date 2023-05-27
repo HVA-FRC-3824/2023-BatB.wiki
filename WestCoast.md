@@ -103,8 +103,6 @@ We simply get the X and Y inputs from the controller and multiply them by negati
 
 <h2 align="center">Design Choices</h2>
 
-Instead of writing an `init()` function to initiliaze our controllers and drive train, we just put that code in the class constructor as that reduces the amount of methods that need to be called and ran. Since the constructor runs everytime you create the class, it is perfect for initilization.
-
-We don't fully create the drive train until after everything is configured just to make sure that we pass correctly made controllers to the drivetrain.
-
-I made the variables all caps with underscores as I find that is easiest to read at glance and with no case sensitivity it's hard to mispell the variables.
+* Instead of writing an `init()` function to initiliaze our controllers and drive train, we just put that code in the class constructor as that reduces the amount of methods that need to be called and ran. Since the constructor runs everytime you create the class, it is perfect for initilization.
+* We don't fully create the drive train until after everything is configured just to make sure that we pass correctly made controllers to the drivetrain.
+* I made the variables all caps with underscores as I find that is easiest to read at glance and with no case sensitivity it's hard to mispell the variables.
