@@ -2,6 +2,7 @@
 
 Main
 * [Robot.java](https://github.com/HVA-FRC-3824/2023-BatB/wiki/Robot)
+* [Constants.java](https://github.com/HVA-FRC-3824/2023-BatB/wiki/Constants)
 
 Subsystems
 * [WestCoast.java](https://github.com/HVA-FRC-3824/2023-BatB/wiki/WestCoast)
