@@ -1,6 +1,7 @@
 <h1 align="center">Pneumatics.java</h1>
 
 <h2 align="center">Design</h2>
+
 For the play the robot must "self destruct" or "break" in some compacity. A good effect for this can be created with the use of pressurized air. In order to manipulate and manage this air we use something called Pneumatics, which in simple terms is just hydraulics with air.
 
 In order to "break" we build up a high pressure, 100-120 psi, then suddenly dump the air through a tube that blows powder into the air. Not only does this created that loud air noise but also shoots up what looks like smoke into the air.
