@@ -2,11 +2,11 @@
 
 <h2 align="center">Design</h2>
 
-Robot.java is the file that houses all the subsystem objects, and is what "runs" whilst the robot is on.
+`Robot.java` is the file that houses all the subsystem objects, and is what "runs" whilst the robot is on.
 
 This is where you should initialize everything for the robot, mainly subsystems and other objects.
 
-Robot also should handle teleopPeriodic() which is where all your control code and peridiocally called functions reside.
+Robot also should handle `teleopPeriodic()` which is where all your control code and peridiocally called functions reside.
 
 For example, the driving code for WestCoast / Swerve.
 
@@ -35,7 +35,7 @@ public void robotInit() {
 
 To break this down:
 
-* We use `@Override` to declare that we have our own init code. Since Robot.java extends `TimedRobot` these methods already exist and must be overridden to have our own code. This is standard practice and don't be scared by the fact that we are overriding it.
+* We use `@Override` to declare that we have our own init code. Since `Robot.java` extends `TimedRobot` these methods already exist and must be overridden to have our own code. This is standard practice and don't be scared by the fact that we are overriding it.
 * Then we create and initialize our Subsystems and Joystick.
 * The Joystick is kept private because it should only be seen in this `Robot.java` context.
 * The rest are public and static so they can be called on and used elsewhere in the code if needed without having to be re-declared.
