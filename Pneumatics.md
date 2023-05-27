@@ -39,7 +39,7 @@ public Pneumatics(int can_id)
 
 Let's break this down
 
-* can_id is the id that our Pneumatics Hub has on the canbus. A Pneumatics Hub is a device that interfaces with all your pneumatic devices.
+* `can_id` is the id that our Pneumatics Hub has on the canbus. A Pneumatics Hub is a device that interfaces with all your pneumatic devices.
 * We then create the solenoid with the `PneumaticsModuleType.REVPH` which stands for REV Robotics Pneumatics Hub which we use.
 * The two numbers after that specify the forward and reverse channels. Think of this as the two channels we mentioned earlier. We wired it on the Pneumatics Hub as 1, and 3. In this case only 3 ever is used since that is the only channel that is needed to open. They both need to be supplied anyways.
 
